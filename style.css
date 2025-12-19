@@ -1,0 +1,76 @@
+/* h2{
+  color: brown;
+  text-shadow: 10px 30px 50px  rebeccapurple;
+
+}
+p strong{
+  color: black;
+
+}
+p {
+  border: dotted 10px;
+  margin: auto;
+  padding: 10px 20px 30px 40px;
+  text-decoration-style: dotted;
+  text-shadow: 3px 3px 5px rebeccapurple;
+  font-size: 40px;
+  color: black;
+  Font:italic small-caps bold 18px ;
+}
+/* body{
+  /* background-color:rgb(58, 43, 43);
+  background-image: url(image/flower.png); */
+  /* background-repeat: no-repeat; */
+  /* background-attachment: scroll; */
+  /* background-image: linear-gradient(circle 200px at top, yellow ,black);
+/* } */ 
+/* .parent{
+  background: blue;
+  height: 200px;
+  width:200px; */
+/* 
+
+}
+.one{
+  background:gold;
+}
+.three{
+  background: purple;
+  position: absolute;
+  top: 0;
+  left:0;
+  position:sticky;
+  overflow: scroll; */ */
+/* }
+.green{
+  background: green;
+  top:20px;
+  left:20px;
+  z-index:2;
+}
+ol{
+  list-style: disc inside url(image/flower.png); */
+  /* list-style-position: disc;
+}
+div:hover{
+  background-color: aqua;
+  height:50px;
+  width: 100px;
+
+  
+}
+div:active{
+  background-color: red
+  
+  
+  
+}
+div:empty{
+  background-color: black; */
+/* } */
+div{
+  height: 80px;
+  width:80px;
+  background-color: yellow;
+  transform: translate Y (opx,100px);
+}
